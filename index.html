@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tienda con IA · el flujo para revisarla</title>
+<meta name="description" content="Los tres enlaces del vídeo y el flujo, con sus prompts, para revisar una tienda montada con IA antes de abrirla.">
+<meta name="robots" content="noindex">
+<style>
+:root{
+  --fondo:#f6f4ef; --tarjeta:#ffffff; --tinta:#16181d; --suave:#5b6170; --linea:#dedad0;
+  --acento:#1f6f5c; --acento-tinta:#ffffff; --aviso:#8a5a00; --aviso-fondo:#fff4d6; --codigo:#f0ede5;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --fondo:#101214; --tarjeta:#181b1f; --tinta:#eceae4; --suave:#a3a8b3; --linea:#2a2e35;
+    --acento:#5cc7ab; --acento-tinta:#0c1512; --aviso:#f0c260; --aviso-fondo:#2b2413; --codigo:#12151a;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--tinta);
+  font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:28px 16px 64px}
+h1{font-size:30px;line-height:1.15;margin:8px 0 10px;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:22px;line-height:1.2;margin:44px 0 12px;text-wrap:balance}
+h3{font-size:18px;margin:0 0 6px}
+p{margin:0 0 12px}
+a{color:var(--acento)}
+.firma{font-size:14px;color:var(--suave);letter-spacing:.04em;text-transform:uppercase;margin:0}
+.entrada{color:var(--suave);margin-bottom:18px}
+.aviso{background:var(--aviso-fondo);color:var(--aviso);border-radius:10px;padding:10px 14px;font-size:15px;margin:0 0 22px}
+.enlaces{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.enlaces a{display:block;background:var(--tarjeta);border:1px solid var(--linea);border-radius:14px;
+  padding:16px 18px;text-decoration:none;color:var(--tinta)}
+.enlaces a:hover,.enlaces a:focus-visible{border-color:var(--acento)}
+.enlaces .n{font-size:13px;color:var(--suave);letter-spacing:.06em;text-transform:uppercase}
+.enlaces .t{display:block;font-size:19px;font-weight:650;margin:2px 0 4px}
+.enlaces .d{display:block;font-size:15px;color:var(--suave)}
+.enlaces .u{display:block;font-size:14px;color:var(--acento);margin-top:6px;word-break:break-all}
+.datos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 18px}
+.datos div{background:var(--tarjeta);border:1px solid var(--linea);border-radius:12px;padding:12px 10px;text-align:center}
+.datos b{display:block;font-size:26px;line-height:1.1;font-variant-numeric:tabular-nums}
+.datos span{font-size:13px;color:var(--suave)}
+ul.lista{margin:0 0 12px;padding-left:20px}
+ul.lista li{margin-bottom:6px}
+.paso{background:var(--tarjeta);border:1px solid var(--linea);border-radius:14px;padding:18px;margin:0 0 16px}
+.paso .num{font-size:13px;color:var(--suave);letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.paso .le{font-size:15px;color:var(--suave);margin:0 0 10px}
+.caja{position:relative;margin:10px 0 0}
+pre{margin:0;background:var(--codigo);border:1px solid var(--linea);border-radius:10px;padding:14px 14px 16px;
+  font:14px/1.5 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;
+  white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere}
+button.copiar{appearance:none;border:0;border-radius:9px;background:var(--acento);color:var(--acento-tinta);
+  font:600 15px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:11px 16px;margin:10px 0 0;cursor:pointer}
+button.copiar:focus-visible{outline:3px solid var(--tinta);outline-offset:2px}
+.pie{margin-top:44px;padding-top:16px;border-top:1px solid var(--linea);font-size:14px;color:var(--suave)}
+@media (max-width:420px){ h1{font-size:26px} .datos b{font-size:22px} }
+</style>
+</head>
+<body>
+<main>
+  <p class="firma">edrian.exe</p>
+  <h1>La tienda que me montó una IA: los enlaces y el flujo para revisarla</h1>
+  <p class="entrada">Lo que te prometí en el vídeo. Tres enlaces y, debajo, los cuatro encargos que le hice a mi agente, listos para copiar.</p>
+  <p class="aviso">Colaboración pagada con BuildYourStore. El primer enlace es mi enlace de colaboración.</p>
+
+  <ul class="enlaces">
+    <li><a href="https://buildyourstore.ai/edrian-exe" rel="sponsored noopener">
+      <span class="n">1 · Monta la tuya</span>
+      <span class="t">BuildYourStore</span>
+      <span class="d">Te deja la tienda montada en unos minutos, gratis. Shopify se paga aparte.</span>
+      <span class="u">buildyourstore.ai/edrian-exe</span></a></li>
+    <li><a href="https://edrian.store" rel="noopener">
+      <span class="n">2 · La mía</span>
+      <span class="t">La tienda del experimento</span>
+      <span class="d">Para que veas qué productos he metido y cómo ha quedado después de revisarla.</span>
+      <span class="u">edrian.store</span></a></li>
+    <li><a href="#flujo">
+      <span class="n">3 · El flujo</span>
+      <span class="t">Cuatro encargos para tu agente</span>
+      <span class="d">Revisar la tienda como un cliente, leer los números, darle un enfoque y aplicar los cambios.</span></a></li>
+  </ul>
+
+  <h2>Lo que pasó con la mía</h2>
+  <p>La dejé un mes sin tocar, tal como salió de la herramienta. Esto es lo que contó Shopify del 6 de noviembre al 1 de diciembre:</p>
+  <div class="datos">
+    <div><b>0</b><span>pedidos</span></div>
+    <div><b>18</b><span>visitas de bots</span></div>
+    <div><b>0</b><span>visitas de personas registradas</span></div>
+  </div>
+  <p>El motivo principal es mío: todos los enlaces del primer vídeo llevaban a montar tu tienda, y a la mía no mandé a nadie. En Europa, además, Shopify solo cuenta a quien acepta las cookies.</p>
+  <p>Después le pasé la tienda a mi agente para que entrase como un cliente. Esto venía puesto de serie:</p>
+  <ul class="lista">
+    <li>Las diez fichas decían «(345 Reviews)», la misma cifra en las diez, sin un solo pedido.</li>
+    <li>Una reseña de cinco estrellas firmada por «Tim» en un altavoz que nunca he vendido.</li>
+    <li>Una cinta de «FREE SHIPPING!» con el envío a 6,99 €.</li>
+    <li>Todo en inglés, y una portada que anunciaba un reproductor de música que no está en el catálogo.</li>
+  </ul>
+  <p>La herramienta monta. Revisar lo que deja puesto, decidir qué tienda quieres y traer gente te toca a ti.</p>
+
+  <h2 id="flujo">El flujo, en cuatro encargos</h2>
+  <p>Yo lo hice con Claude, con acceso al navegador. Vale cualquier agente de IA que pueda abrir páginas y hacer clic. Cambia lo que va entre corchetes.</p>
+
+  <section class="paso">
+    <p class="num">Encargo 1</p>
+    <h3>Que entre como un cliente que no se fía</h3>
+    <p class="le">Le das la dirección de tu tienda. Te devuelve la lista de lo que haría dudar a un comprador.</p>
+    <div class="caja">
+<pre id="p1">Vas a revisar una tienda online como lo haría un cliente que no la conoce y no se fía.
+
+Tienda: [dirección de tu tienda]
+Vendo en: [país]. Mis clientes hablan: [idioma].
+
+Entra como desde un móvil. Recorre la portada, el catálogo y tres fichas de producto. Mete un producto en el carrito y llega hasta la página de pago. Ahí para: no escribas ningún dato ni compres. Si sale un aviso de cookies, recházalas.
+
+Apunta todo lo que haría desconfiar a un cliente. Mira sobre todo:
+1. Reseñas, valoraciones y testimonios. ¿Puede haberlos escrito un comprador de esta tienda? Fíjate en si el número de reseñas es el mismo en todas las fichas.
+2. Envío. Compara lo que promete la portada, lo que dice la ficha y lo que cobra el carrito.
+3. Precios tachados y packs. Haz las cuentas.
+4. Idioma. Cualquier texto que no esté en el idioma de mis clientes.
+5. Portada. ¿Lo que anuncia está en el catálogo?
+6. Páginas legales: devoluciones, envíos, condiciones, aviso legal y privacidad. Di cuáles existen y cuáles no.
+7. Enlaces rotos y restos del proveedor a la vista: códigos, enchufes de otros países, plazos que se contradicen.
+
+Devuélveme una tabla ordenada por gravedad. Primero lo que es falso o no se puede comprobar. Después lo que quita las ganas de comprar. Al final lo que es pulido. En cada fila: qué has visto, en qué página y la frase literal.
+
+No des por bueno nada que no hayas visto tú. Si no has podido abrir algo, dilo.</pre>
+      <button class="copiar" data-de="p1">Copiar el encargo 1</button>
+    </div>
+  </section>
+
+  <section class="paso">
+    <p class="num">Encargo 2</p>
+    <h3>Qué está funcionando y qué no</h3>
+    <p class="le">Le das los números de la tienda. Te dice cuánta gente ha entrado de verdad y si se puede concluir algo.</p>
+    <div class="caja">
+<pre id="p2">Te paso los números de mi tienda online y los sitios donde he puesto su enlace.
+
+Visitas y pedidos, por día: [pega el informe de sesiones de tu tienda: visitas de personas, visitas de bots y pedidos]
+Dónde está el enlace: [bio, vídeos, mensajes; pega cada enlace tal cual]
+
+Ten en cuenta que en Europa la tienda solo cuenta a quien acepta las cookies.
+
+Dime, por este orden:
+1. Cuánta gente ha entrado y cuánto es tráfico automático.
+2. De dónde viene cada visita. Si un enlace que yo creía que llevaba a la tienda lleva a otro sitio, dímelo lo primero.
+3. En qué paso se va la gente: portada, ficha, carrito o pago.
+4. Qué se puede concluir con estos números y qué no. Si hay tan pocas visitas que no se puede concluir nada, dilo así.
+
+No rellenes con consejos generales.</pre>
+      <button class="copiar" data-de="p2">Copiar el encargo 2</button>
+    </div>
+  </section>
+
+  <section class="paso">
+    <p class="num">Encargo 3</p>
+    <h3>Un enfoque y los textos</h3>
+    <p class="le">Le das la lista de productos. Te devuelve las colecciones, los títulos y las descripciones, sin inventar datos.</p>
+    <div class="caja">
+<pre id="p3">Esta es la lista de productos de mi tienda, con la ficha del proveedor de cada uno:
+[pega títulos, precios y descripciones]
+
+Hoy es: [fecha]. Vendo en: [país]. Idioma: [idioma].
+
+1. Agrupa los productos por para qué sirven. Propón un enfoque para la tienda con dos o tres colecciones y dime qué productos se quedan fuera y por qué.
+2. Escribe un título de 40 caracteres como mucho para cada producto.
+3. Escribe la descripción de cada uno en este orden: qué problema resuelve, para quién es, qué hace, ficha técnica, envío y devolución.
+
+Reglas:
+- Usa solo datos que estén en la ficha del proveedor. Si falta uno (medidas, potencia, número de enchufes), no lo inventes: escribe FALTA.
+- Nada de reseñas, valoraciones ni precios de «antes» que no hayan existido.
+- Si un producto no hace lo que dice su título, dímelo.</pre>
+      <button class="copiar" data-de="p3">Copiar el encargo 3</button>
+    </div>
+  </section>
+
+  <section class="paso">
+    <p class="num">Encargo 4</p>
+    <h3>Aplicarlo y comprobarlo</h3>
+    <p class="le">Solo si tu agente puede manejar el navegador con tu sesión abierta. Si no, pega tú los textos: el resultado es el mismo.</p>
+    <div class="caja">
+<pre id="p4">Tienes abierto el panel de administración de mi tienda, con mi sesión. Aplica esta lista de cambios, de uno en uno:
+[pega la lista de cambios y los textos nuevos]
+
+Antes de empezar, duplica el tema para que el estado de hoy quede guardado.
+
+Después de cada cambio, abre la tienda pública y comprueba que se ve. Si no se ve, para y dímelo.
+
+No toques pagos, datos fiscales, dominios ni aplicaciones. No borres productos ni variantes: déjalos en borrador y avísame.
+
+Al acabar, dame dos listas: lo que has hecho y lo que no has podido hacer.</pre>
+      <button class="copiar" data-de="p4">Copiar el encargo 4</button>
+    </div>
+  </section>
+
+  <h2>Lo que no arregla ningún encargo</h2>
+  <ul class="lista">
+    <li><b>Que entre gente.</b> Una tienda sin un enlace que lleve a ella da cero, por bien que quede.</li>
+    <li><b>Lo legal.</b> Devoluciones, aviso legal y lo que te toque por vender: eso lo revisa una persona que sepa.</li>
+    <li><b>Quién envía el pedido.</b> Antes de abrir, haz una compra de prueba y mira quién la sirve y con qué se paga.</li>
+  </ul>
+
+  <p class="pie">edrian.exe · Colaboración pagada con BuildYourStore · Datos de Shopify del 6 de noviembre al 1 de diciembre de 2026.</p>
+</main>
+<script>
+document.querySelectorAll('button.copiar').forEach(function (b) {
+  var rotulo = b.textContent;
+  b.addEventListener('click', function () {
+    var texto = document.getElementById(b.dataset.de).textContent;
+    var hecho = function () {
+      b.textContent = 'Copiado';
+      setTimeout(function () { b.textContent = rotulo; }, 1800);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(texto).then(hecho, function () { reserva(texto, hecho); });
+    } else {
+      reserva(texto, hecho);
+    }
+  });
+});
+function reserva(texto, hecho) {
+  var a = document.createElement('textarea');
+  a.value = texto;
+  a.setAttribute('readonly', '');
+  a.style.position = 'fixed';
+  a.style.opacity = '0';
+  document.body.appendChild(a);
+  a.select();
+  try { document.execCommand('copy'); hecho(); } catch (e) {}
+  document.body.removeChild(a);
+}
+</script>
+</body>
+</html>
